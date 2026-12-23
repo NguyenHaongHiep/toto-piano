@@ -1,0 +1,31 @@
+{
+  "package": "pdfjs-dist",
+  "version": "3.2.146",
+  "build": "legacy",
+  "license": "Apache-2.0",
+  "repo": "https://github.com/mozilla/pdfjs-dist",
+  "commit": "7b877584ca3b23b47f0be0a83140e3c199853ec8",
+  "files": {
+    "LICENSE": {
+      "source_path": "LICENSE",
+      "commit": "7b877584ca3b23b47f0be0a83140e3c199853ec8",
+      "bytes": 10174,
+      "git_sha1": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "pdf.min.js": {
+      "source_path": "legacy/build/pdf.min.js",
+      "commit": "7b877584ca3b23b47f0be0a83140e3c199853ec8",
+      "bytes": 369380,
+      "git_sha1": "a0ac0ccb884c067f7a3383afd64e9f9a3d005ead",
+      "sha256": "8f3bbfcf10ba028cf3b35009ca52902e5b04af9ded69a016a8a15d7c304a38f8"
+    },
+    "pdf.worker.min.js": {
+      "source_path": "legacy/build/pdf.worker.min.js",
+      "commit": "7b877584ca3b23b47f0be0a83140e3c199853ec8",
+      "bytes": 1121328,
+      "git_sha1": "cf127302402fc8f82139261caaf7c025b52ea2b8",
+      "sha256": "c0cb866ed180093140de1bb00a68781178c6c1ba8f46033d908ca47a96881197"
+    }
+  }
+}

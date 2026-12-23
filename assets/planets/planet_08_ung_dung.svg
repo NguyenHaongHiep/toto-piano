@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="50%" r="48%">
+      <stop offset="46%" stop-color="#72B9FA" stop-opacity="0.30"/>
+      <stop offset="66%" stop-color="#835CDA" stop-opacity="0.18"/>
+      <stop offset="86%" stop-color="#F5C76B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#10132F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sphereBase" cx="34%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#6076EA"/>
+      <stop offset="28%" stop-color="#332E82"/>
+      <stop offset="62%" stop-color="#1B1948"/>
+      <stop offset="100%" stop-color="#0D0C26"/>
+    </radialGradient>
+    <radialGradient id="terminator" cx="30%" cy="26%" r="78%">
+      <stop offset="0%" stop-color="#72B9FA" stop-opacity="0.22"/>
+      <stop offset="44%" stop-color="#0E0D2A" stop-opacity="0"/>
+      <stop offset="78%" stop-color="#0B0A24" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#07061A" stop-opacity="0.62"/>
+    </radialGradient>
+    <radialGradient id="rimHighlight" cx="26%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#C9F1FF" stop-opacity="0.52"/>
+      <stop offset="40%" stop-color="#72B9FA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#72B9FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRiver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C2"/>
+      <stop offset="48%" stop-color="#F5C76B"/>
+      <stop offset="100%" stop-color="#E879B9"/>
+    </linearGradient>
+    <linearGradient id="cyanSwirl" x1="0%" y1="20%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#5CE1E6"/>
+      <stop offset="52%" stop-color="#72B9FA"/>
+      <stop offset="100%" stop-color="#C9B8FA"/>
+    </linearGradient>
+    <linearGradient id="ringMain" x1="0%" y1="60%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#72B9FA" stop-opacity="0.20"/>
+      <stop offset="22%" stop-color="#C9B8FA" stop-opacity="0.88"/>
+      <stop offset="52%" stop-color="#F5C76B" stop-opacity="0.96"/>
+      <stop offset="78%" stop-color="#5CE1E6" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#835CDA" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="ringOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E879B9" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#FFF0B8" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="#72B9FA" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#835CDA" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="moonGold" cx="34%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FFF6D6"/>
+      <stop offset="55%" stop-color="#F5C76B"/>
+      <stop offset="100%" stop-color="#734E2E"/>
+    </radialGradient>
+    <radialGradient id="moonCyan" cx="34%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#EBF9FF"/>
+      <stop offset="55%" stop-color="#72B9FA"/>
+      <stop offset="100%" stop-color="#223675"/>
+    </radialGradient>
+    <radialGradient id="moonLilac" cx="34%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FFF0FA"/>
+      <stop offset="55%" stop-color="#C9B8FA"/>
+      <stop offset="100%" stop-color="#4A2F7A"/>
+    </radialGradient>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowTiny" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="cloudBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <filter id="painterly" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.036" numOctaves="3" seed="11" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="planetClip"><circle cx="256" cy="256" r="138"/></clipPath>
+    <clipPath id="frontRingClip"><rect x="0" y="256" width="512" height="256"/></clipPath>
+    <clipPath id="backRingClip"><rect x="0" y="0" width="512" height="256"/></clipPath>
+  </defs>
+
+  <circle cx="256" cy="256" r="214" fill="url(#aura)"/>
+
+  <!-- Back rings -->
+  <g transform="rotate(-19 256 256)">
+    <g clip-path="url(#backRingClip)">
+      <ellipse cx="256" cy="256" rx="224" ry="74" fill="none" stroke="url(#ringOuter)" stroke-width="11" opacity="0.48" filter="url(#glowSoft)"/>
+      <ellipse cx="256" cy="256" rx="202" ry="64" fill="none" stroke="url(#ringMain)" stroke-width="15" opacity="0.62" filter="url(#painterly)"/>
+      <ellipse cx="256" cy="256" rx="184" ry="56" fill="none" stroke="#E8E5F7" stroke-width="2.0" opacity="0.52" stroke-dasharray="14 8 4 10"/>
+      <ellipse cx="256" cy="256" rx="212" ry="69" fill="none" stroke="#F5C76B" stroke-width="1.8" opacity="0.58" stroke-dasharray="22 14 5 18"/>
+    </g>
+  </g>
+
+  <circle cx="118" cy="186" r="10.5" fill="url(#moonLilac)" filter="url(#glowTiny)"/>
+
+  <!-- Sphere body -->
+  <g clip-path="url(#planetClip)">
+    <circle cx="256" cy="256" r="140" fill="url(#sphereBase)"/>
+    <!-- Painterly layered atmospheric swirls -->
+    <g filter="url(#painterly)" opacity="0.94">
+      <path d="M88,164 C162,126 232,196 322,148 C372,122 406,144 432,158 L432,208 C368,186 308,236 226,204 C166,182 126,214 88,200 Z" fill="#464BA8" opacity="0.72"/>
+      <path d="M88,218 C156,192 228,256 308,206 C356,176 394,202 432,222 L432,284 C362,254 294,302 218,268 C160,242 122,276 88,262 Z" fill="#684FC4" opacity="0.68"/>
+      <path d="M90,290 C158,268 228,328 312,282 C360,256 396,282 430,302 L430,362 C362,332 284,380 208,348 C152,324 116,348 90,334 Z" fill="#2A4699" opacity="0.74"/>
+      <path d="M96,350 C172,326 244,376 332,334 C374,314 402,330 428,346 L428,408 L96,408 Z" fill="#1D2766" opacity="0.76"/>
+
+      <!-- Soft blurred swirling cyan/lavender/gold cloud ribbons -->
+      <path d="M104,192 C164,158 214,224 288,178 C334,150 374,174 414,158" fill="none" stroke="url(#cyanSwirl)" stroke-width="18" stroke-linecap="round" opacity="0.62" filter="url(#cloudBlur)"/>
+      <path d="M108,268 C176,228 242,296 322,240 C364,210 392,232 418,220" fill="none" stroke="url(#cyanSwirl)" stroke-width="13" stroke-linecap="round" opacity="0.58" filter="url(#cloudBlur)"/>
+      <path d="M116,230 C186,196 246,258 328,210 C368,186 392,198 416,188" fill="none" stroke="url(#goldRiver)" stroke-width="11" stroke-linecap="round" opacity="0.82" filter="url(#glowTiny)"/>
+      <path d="M138,328 C198,292 264,342 338,290 C370,268 394,282 416,272" fill="none" stroke="url(#goldRiver)" stroke-width="8.5" stroke-linecap="round" opacity="0.72" filter="url(#cloudBlur)"/>
+      <path d="M150,148 C196,126 258,158 318,132" fill="none" stroke="#C9F1FF" stroke-width="9" stroke-linecap="round" opacity="0.48" filter="url(#cloudBlur)"/>
+      <path d="M180,174 C216,158 232,192 268,174" fill="none" stroke="#E8E5F7" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+      <path d="M278,264 C308,244 334,274 366,252" fill="none" stroke="#FFF2C2" stroke-width="5" stroke-linecap="round" opacity="0.62"/>
+      <path d="M134,296 C168,280 206,308 242,290" fill="none" stroke="#E879B9" stroke-width="6.5" stroke-linecap="round" opacity="0.52" filter="url(#cloudBlur)"/>
+      <path d="M204,228 C222,216 246,220 236,236 C226,250 198,240 204,228 Z" fill="#FFF2C2" opacity="0.34" filter="url(#cloudBlur)"/>
+    </g>
+
+    <!-- Delicate constellation sparkles inside planet -->
+    <g fill="#FFF5CE" filter="url(#glowTiny)">
+      <circle cx="192" cy="182" r="2.5"/><circle cx="246" cy="212" r="2.0"/>
+      <circle cx="294" cy="192" r="2.9"/><circle cx="268" cy="252" r="2.3"/>
+      <circle cx="204" cy="292" r="2.7"/><circle cx="332" cy="240" r="2.1"/>
+      <circle cx="256" cy="316" r="2.4"/><circle cx="164" cy="236" r="1.9"/>
+    </g>
+
+    <!-- Smooth spherical rim light & terminator shading (no hard edge artifacts!) -->
+    <circle cx="256" cy="256" r="138" fill="url(#rimHighlight)"/>
+    <circle cx="256" cy="256" r="138" fill="url(#terminator)"/>
+  </g>
+
+  <circle cx="256" cy="256" r="138.5" fill="none" stroke="#72B9FA" stroke-width="1.8" opacity="0.56" filter="url(#glowTiny)"/>
+
+  <!-- Front galaxy spiral rings -->
+  <g transform="rotate(-19 256 256)">
+    <g clip-path="url(#frontRingClip)">
+      <ellipse cx="256" cy="256" rx="224" ry="74" fill="none" stroke="url(#ringOuter)" stroke-width="13" opacity="0.68" filter="url(#glowSoft)"/>
+      <ellipse cx="256" cy="256" rx="202" ry="64" fill="none" stroke="url(#ringMain)" stroke-width="17" opacity="0.90" filter="url(#painterly)"/>
+      <ellipse cx="256" cy="256" rx="195" ry="61" fill="none" stroke="#FFF6D6" stroke-width="2.6" opacity="0.86"/>
+      <ellipse cx="256" cy="256" rx="212" ry="69" fill="none" stroke="#72B9FA" stroke-width="2.0" opacity="0.82" stroke-dasharray="18 10 4 12"/>
+      <ellipse cx="256" cy="256" rx="176" ry="53" fill="none" stroke="#C9B8FA" stroke-width="1.8" opacity="0.72" stroke-dasharray="8 9 3 7"/>
+    </g>
+    <path d="M 90,263 L 92.8,273.2 L 103,276 L 92.8,278.8 L 90,289 L 87.2,278.8 L 77,276 L 87.2,273.2 Z" fill="#FFF6D6" opacity="0.96" filter="url(#glowTiny)"/>
+    <path d="M 410,239 L 412.4,247.6 L 421,250 L 412.4,252.4 L 410,261 L 407.6,252.4 L 399,250 L 407.6,247.6 Z" fill="#5CE1E6" opacity="0.92" filter="url(#glowTiny)"/>
+    <path d="M 236,304 L 239.2,315.8 L 251,319 L 239.2,322.2 L 236,334 L 232.8,322.2 L 221,319 L 232.8,315.8 Z" fill="#FFFFFF" opacity="0.98" filter="url(#glowSoft)"/>
+    <path d="M 328,303 L 330,310 L 337,312 L 330,314 L 328,321 L 326,314 L 319,312 L 326,310 Z" fill="#F5C76B" opacity="0.90"/>
+    <path d="M 174,290.5 L 175.8,296.2 L 181.5,298 L 175.8,299.8 L 174,305.5 L 172.2,299.8 L 166.5,298 L 172.2,296.2 Z" fill="#E879B9" opacity="0.88"/>
+  </g>
+
+  <g filter="url(#glowTiny)">
+    <circle cx="404" cy="176" r="14" fill="url(#moonGold)"/>
+    <circle cx="404" cy="176" r="19" fill="none" stroke="#FFF0B8" stroke-width="1.2" opacity="0.45"/>
+    <circle cx="136" cy="364" r="11.5" fill="url(#moonCyan)"/>
+    <path d="M 356,104 L 358.6,115.4 L 370,118 L 358.6,120.6 L 356,132 L 353.4,120.6 L 342,118 L 353.4,115.4 Z" fill="#FFF6D6" opacity="0.95"/>
+    <path d="M 108,282 L 110,290 L 118,292 L 110,294 L 108,302 L 106,294 L 98,292 L 106,290 Z" fill="#72B9FA" opacity="0.90"/>
+    <path d="M 398,332 L 400.4,341.6 L 410,344 L 400.4,346.4 L 398,356 L 395.6,346.4 L 386,344 L 395.6,341.6 Z" fill="#C9B8FA" opacity="0.92"/>
+    <path d="M 168,96 L 169.8,102.2 L 176,104 L 169.8,105.8 L 168,112 L 166.2,105.8 L 160,104 L 166.2,102.2 Z" fill="#E879B9" opacity="0.88"/>
+    <circle cx="96" cy="242" r="2.2" fill="#FFF0B8" opacity="0.85"/>
+    <circle cx="428" cy="288" r="2.4" fill="#5CE1E6" opacity="0.88"/>
+    <circle cx="302" cy="108" r="2.0" fill="#C9B8FA" opacity="0.82"/>
+    <circle cx="220" cy="402" r="2.1" fill="#F5C76B" opacity="0.80"/>
+  </g>
+</svg>

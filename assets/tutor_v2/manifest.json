@@ -1,0 +1,42 @@
+{
+  "version": "v2",
+  "task": "PIANO-V04-08",
+  "assets": [
+    {
+      "file": "assets/tutor_v2/tutor_v2_01_teaching.webp",
+      "format": "image/webp",
+      "width": 640,
+      "height": 800,
+      "bytes": 55452,
+      "sha256": "11df8c5627cf026dcc9d712df2def2db9b6797d49bfa8eeba77b98f3fd7bcc36",
+      "source_file": "tutor_v2_teaching_1797926864783.jpg"
+    },
+    {
+      "file": "assets/tutor_v2/tutor_v2_02_thinking.webp",
+      "format": "image/webp",
+      "width": 640,
+      "height": 800,
+      "bytes": 54112,
+      "sha256": "e596f99a2468af62e32a8f82d648028fa11ebce2fa7c3ff39d8d2505716731ac",
+      "source_file": "tutor_v2_thinking_1797926886493.jpg"
+    },
+    {
+      "file": "assets/tutor_v2/tutor_v2_03_encouraging.webp",
+      "format": "image/webp",
+      "width": 640,
+      "height": 800,
+      "bytes": 55218,
+      "sha256": "0fdbce727ab22c2e65a23a88608b669e7a7174d3fd68a1084d6932e65bab5228",
+      "source_file": "tutor_v2_encouraging_1797926886445.jpg"
+    },
+    {
+      "file": "assets/tutor_v2/tutor_v2_04_happy.webp",
+      "format": "image/webp",
+      "width": 640,
+      "height": 800,
+      "bytes": 56860,
+      "sha256": "50c60ea60293ac44cc46780529d2df9390d09337762b5d3318ef7721272eb9e1",
+      "source_file": "tutor_v2_happy_1797926892154.jpg"
+    }
+  ]
+}

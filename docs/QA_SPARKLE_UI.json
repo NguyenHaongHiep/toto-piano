@@ -1,0 +1,267 @@
+{
+  "passed": 52,
+  "total": 52,
+  "failed": [],
+  "checks": [
+    {
+      "name": "qa_extracted_240_quiz_keys",
+      "pass": true,
+      "detail": "extracted=240"
+    },
+    {
+      "name": "no_dummy_minh_profile",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dashboard_has_hero_journey_schedule",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop_sidebar_fixed_visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport_desktop_1366x768_overflow_0",
+      "pass": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "viewport_desktop_1366x768_touch_44px",
+      "pass": true,
+      "detail": "smallBtns=[]"
+    },
+    {
+      "name": "viewport_desktop_1366x768_nav_mode",
+      "pass": true,
+      "detail": "mobileTopbar=False"
+    },
+    {
+      "name": "viewport_ipad_land_1180x820_overflow_0",
+      "pass": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "viewport_ipad_land_1180x820_touch_44px",
+      "pass": true,
+      "detail": "smallBtns=[]"
+    },
+    {
+      "name": "viewport_ipad_land_1180x820_nav_mode",
+      "pass": true,
+      "detail": "mobileTopbar=False"
+    },
+    {
+      "name": "viewport_ipad_port_820x1180_overflow_0",
+      "pass": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "viewport_ipad_port_820x1180_touch_44px",
+      "pass": true,
+      "detail": "smallBtns=[]"
+    },
+    {
+      "name": "viewport_ipad_port_820x1180_nav_mode",
+      "pass": true,
+      "detail": "mobileTopbar=True"
+    },
+    {
+      "name": "viewport_mobile_390x844_overflow_0",
+      "pass": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "viewport_mobile_390x844_touch_44px",
+      "pass": true,
+      "detail": "smallBtns=[]"
+    },
+    {
+      "name": "viewport_mobile_390x844_nav_mode",
+      "pass": true,
+      "detail": "mobileTopbar=True"
+    },
+    {
+      "name": "mobile_drawer_opens_with_backdrop",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile_drawer_closes_on_escape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile_drawer_closes_on_backdrop",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sparkle_mid_transition_active",
+      "pass": true,
+      "detail": "clip=circle(275.8px at -92px 158px), canvasSamples=2079, spawned=17"
+    },
+    {
+      "name": "sparkle_pointer_origin_accurate",
+      "pass": true,
+      "detail": "expected=(156,158), got=(156,158)"
+    },
+    {
+      "name": "sparkle_dpr_capped_at_2",
+      "pass": true,
+      "detail": "dpr=2"
+    },
+    {
+      "name": "sparkle_settled_clean_no_idle_raf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "curriculum_active_planet_floating",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sparkle_keyboard_origin_center_and_focus",
+      "pass": true,
+      "detail": "kb={'st': {'originX': 124, 'originY': 212, 'source': 'keyboard', 'durationMs': 650, 'particleCap': 42, 'dpr': 2, 'maxRadius': 1393, 'spawnedTotal': 5, 'cancelled': False}, 'focusedNav': 'practice'}"
+    },
+    {
+      "name": "sparkle_rapid_clicks_clean_settle",
+      "pass": true,
+      "detail": "rapid={'view': 'library', 'active': False, 'live': 0, 'clip': ''}"
+    },
+    {
+      "name": "sparkle_resize_cancels_cleanly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sparkle_tab_hidden_cancels_and_pauses",
+      "pass": true,
+      "detail": "vis={'active': False, 'clip': '', 'hiddenCls': True}"
+    },
+    {
+      "name": "reduced_motion_skips_sparkle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sparkle_disabled_skips_wave",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sparkle_prefs_persist_reload",
+      "pass": true,
+      "detail": "persisted={'en': False, 'spd': 420, 'den': 'low', 'cap': 28}"
+    },
+    {
+      "name": "os_reduced_motion_skips_sparkle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lesson_quiz_10_questions_rendered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gate_l1_1_70pct_keeps_l1_2_locked",
+      "pass": true,
+      "detail": "unlocked=['l1_1']"
+    },
+    {
+      "name": "gate_l1_1_80pct_unlocks_only_l1_2",
+      "pass": true,
+      "detail": "unlocked=['l1_1', 'l1_2'], reviews=3"
+    },
+    {
+      "name": "warp_v2_button_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "warp_v2_starts_focuses_skip_has_stop",
+      "pass": true,
+      "detail": "ws={'active': True, 'focusedId': 'warpSkipBtn', 'hasStop': True}"
+    },
+    {
+      "name": "warp_v2_escape_exits_to_l1_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "journey_card_reflects_real_unlocked_planets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "l1_1_readonly_results_opened",
+      "pass": true,
+      "detail": "res_mode={'mode': 'results', 'lid': 'l1_1'}"
+    },
+    {
+      "name": "l3_3_saved_session_shown_on_today",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "regression_3_3_draft_and_step_preserved_after_1_1_results_and_reload",
+      "pass": true,
+      "detail": "l33={'step': 4, 'drafts': 3, 'selectedBtns': 3, 'l1_1_hist': 2}"
+    },
+    {
+      "name": "pdfjs_offline_2page_loaded",
+      "pass": true,
+      "detail": "pdf_st={'status': 'ready', 'kind': 'pdf', 'fileName': 'test_sheet_2page.pdf', 'detectedMime': 'application/pdf', 'errorCode': '', 'renderer': 'pdfjs', 'pageCount': 2, 'currentPage': 1, 'zoom': 1, 'fitMode': 'width', 'rotation': 0, 'panX': 0, 'panY': 0, 'displayW': 616, 'displayH': 797, 'expanded': False, 'pinMode': False, 'thumbOpen': False, 'pdfJsState': 'ready', 'warningsCount': 0, 'warnings': [], 'bookmarkCount': 0, 'activeObjectUrls': 1, 'revokedObjectUrls': 0}"
+    },
+    {
+      "name": "pdfjs_rotate_90_and_page2",
+      "pass": true,
+      "detail": "pdf_st2={'status': 'ready', 'kind': 'pdf', 'fileName': 'test_sheet_2page.pdf', 'detectedMime': 'application/pdf', 'errorCode': '', 'renderer': 'pdfjs', 'pageCount': 2, 'currentPage': 2, 'zoom': 1, 'fitMode': 'width', 'rotation': 90, 'panX': 0, 'panY': 11, 'displayW': 616, 'displayH': 476, 'expanded': False, 'pinMode': False, 'thumbOpen': False, 'pdfJsState': 'ready', 'warningsCount': 0, 'warnings': [], 'bookmarkCount': 0, 'activeObjectUrls': 1, 'revokedObjectUrls': 0}"
+    },
+    {
+      "name": "pdfjs_revoke_object_urls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "import_preview_shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "import_legacy_v04_09_json_ok",
+      "pass": true,
+      "detail": "imp={'en': True, 'spd': 650, 'den': 'auto', 'done': 8, 'drafts': 1}"
+    },
+    {
+      "name": "audio_engine_and_chord_ok",
+      "pass": true,
+      "detail": "piano={'ok': True, 'activated': True}"
+    },
+    {
+      "name": "musicsvg_intact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero_console_errors",
+      "pass": true,
+      "detail": "errors=[]"
+    },
+    {
+      "name": "zero_page_errors",
+      "pass": true,
+      "detail": "errors=[]"
+    },
+    {
+      "name": "zero_external_requests",
+      "pass": true,
+      "detail": "ext=[]"
+    }
+  ]
+}

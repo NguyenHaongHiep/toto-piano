@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 384" width="1024" height="384">
+  <defs>
+    <linearGradient id="tMain" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#835CDA" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#72B9FA" stop-opacity="0.28"/>
+      <stop offset="68%" stop-color="#5CE1E6" stop-opacity="0.72"/>
+      <stop offset="92%" stop-color="#FFF0B8" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tCore" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#C9B8FA" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#72B9FA" stop-opacity="0.45"/>
+      <stop offset="86%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tPink" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#E879B9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E879B9" stop-opacity="0.38"/>
+      <stop offset="90%" stop-color="#F5C76B" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF0B8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurBig" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="blurMed" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Wide atmospheric plume -->
+  <path d="M 30,205 C 240,180 560,125 975,154 L 975,230 C 560,259 240,210 30,205 Z" fill="url(#tMain)" filter="url(#blurBig)"/>
+  <!-- Secondary pink-gold ribbon -->
+  <path d="M 140,176 C 360,136 670,138 960,168 C 720,160 440,172 140,176 Z" fill="url(#tPink)" filter="url(#blurMed)"/>
+  <path d="M 190,224 C 410,252 690,248 960,216 C 710,224 440,216 190,224 Z" fill="url(#tPink)" filter="url(#blurMed)"/>
+  <!-- Twin bright core jets -->
+  <path d="M 220,172 C 480,164 740,162 965,171 C 740,181 480,180 220,172 Z" fill="url(#tCore)" filter="url(#blurMed)"/>
+  <path d="M 260,212 C 500,204 750,202 965,213 C 750,222 500,220 260,212 Z" fill="url(#tCore)" filter="url(#blurMed)"/>
+  <!-- Sparkle flecks in wake -->
+  <g filter="url(#blurMed)">
+    <path d="M 830.0,139.0 L 832.6,149.4 L 843.0,152.0 L 832.6,154.6 L 830.0,165.0 L 827.4,154.6 L 817.0,152.0 L 827.4,149.4 Z" fill="#FFF0B8" fill-opacity="0.92" />
+    <path d="M 710.0,221.0 L 712.2,229.8 L 721.0,232.0 L 712.2,234.2 L 710.0,243.0 L 707.8,234.2 L 699.0,232.0 L 707.8,229.8 Z" fill="#5CE1E6" fill-opacity="0.88" />
+    <path d="M 585.0,159.0 L 586.9,166.1 L 594.0,168.0 L 586.9,169.9 L 585.0,177.0 L 583.1,169.9 L 576.0,168.0 L 583.1,166.1 Z" fill="#FFFFFF" fill-opacity="0.86" />
+    <path d="M 440.0,198.0 L 441.7,204.3 L 448.0,206.0 L 441.7,207.7 L 440.0,214.0 L 438.3,207.7 L 432.0,206.0 L 438.3,204.3 Z" fill="#E879B9" fill-opacity="0.76" />
+    <circle cx="882" cy="192" r="3.2" fill="#FFFFFF" opacity="0.90"/>
+    <circle cx="765" cy="186" r="2.6" fill="#5CE1E6" opacity="0.82"/>
+    <circle cx="640" cy="218" r="2.4" fill="#FFF0B8" opacity="0.72"/>
+    <circle cx="515" cy="176" r="2.2" fill="#C9B8FA" opacity="0.64"/>
+    <circle cx="370" cy="198" r="1.9" fill="#72B9FA" opacity="0.54"/>
+    <circle cx="290" cy="184" r="1.7" fill="#E8E5F7" opacity="0.45"/>
+  </g>
+</svg>
